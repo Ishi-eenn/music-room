@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.tsbuildinfo
+build/
+coverage/
+.expo/
+Pods/
+*.log
+.DS_Store
+.claude/settings.local.json
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+*.vsix
+
+# 42の課題PDF(著作物のため公開しない)
+en.subject.pdf

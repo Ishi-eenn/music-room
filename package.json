@@ -1,0 +1,10 @@
+{
+  "name": "music-room",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces"
+  }
+}

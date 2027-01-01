@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: musicroom
+      POSTGRES_DB: musicroom
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?.envにPOSTGRES_PASSWORDを設定してください}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U musicroom"]
+      interval: 2s
+      retries: 20
+volumes:
+  db:
